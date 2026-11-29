@@ -1,21 +1,33 @@
 (function ($) {
     "use strict";
     
-    // Smooth scrolling on the navbar links
-    $(".navbar-nav a").on('click', function (event) {
-        if (this.hash !== "") {
+   // Smooth scrolling on the navbar links
+$(".navbar-nav a").on('click', function (event) {
+
+    const linkUrl = new URL(this.href);
+    const currentUrl = new URL(window.location.href);
+
+    // Check whether the link points to another page
+    if (linkUrl.pathname !== currentUrl.pathname) {
+        return; // Let the browser navigate normally
+    }
+
+    // Smooth scrolling only on the current page
+    if (this.hash !== "") {
+        const target = $(this.hash);
+
+        if (target.length) {
             event.preventDefault();
-            
+
             $('html, body').animate({
-                scrollTop: $(this.hash).offset().top - 30
+                scrollTop: target.offset().top - 30
             }, 1500, 'easeInOutExpo');
-            
-            if ($(this).parents('.navbar-nav').length) {
-                $('.navbar-nav .active').removeClass('active');
-                $(this).closest('a').addClass('active');
-            }
+
+            $('.navbar-nav .active').removeClass('active');
+            $(this).addClass('active');
         }
-    });
+    }
+});
     
 
     // Typed Initiate

@@ -1,0 +1,147 @@
+{% load static %}
+
+<div class="portfolio" id="portfolio">
+  <div class="content-inner">
+    <div class="content-header">
+      <h2>Portfolio</h2>
+    </div>
+
+    <div class="row">
+      <div class="col-lg-12">
+        <ul id="portfolio-flters">
+          <li data-filter="*" class="filter-active">All</li>
+          <li data-filter=".flutter">Flutter</li>
+          <li data-filter=".website">Website</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row portfolio-container">
+      <!-- ATLAR -->
+      <div class="col-lg-4 col-md-6 portfolio-item website">
+        <div class="portfolio-wrap">
+          <figure>
+            <img
+              src="{% static 'resume/img/atlar.png' %}"
+              class="img-fluid"
+              alt="ATLAR Textile Website"
+            />
+
+            <a
+              href="{% static 'resume/img/atlar.png' %}"
+              data-lightbox="portfolio"
+              data-title="ATLAR Textile"
+              class="link-preview"
+              title="Preview"
+            >
+              <i class="fa fa-eye"></i>
+            </a>
+
+            <a
+              href="https://www.atlartextile.ir"
+              class="link-details"
+              title="Visit Website"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa fa-link"></i>
+            </a>
+
+            <a
+              class="portfolio-title"
+              href="https://www.atlartextile.ir"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              ATLAR <span>Django Web Development</span>
+            </a>
+          </figure>
+        </div>
+      </div>
+
+      <!-- HOTELINO -->
+      <div class="col-lg-4 col-md-6 portfolio-item flutter">
+        <div class="portfolio-wrap">
+          <figure>
+            <img
+              src="{% static 'resume/img/hotelino.jpg' %}"
+              class="img-fluid"
+              alt="Hotelino Flutter App"
+            />
+
+            <a
+              href="{% static 'resume/img/hotelino.jpg' %}"
+              class="link-preview"
+              data-lightbox="portfolio"
+              data-title="Hotelino"
+              title="Preview"
+            >
+              <i class="fa fa-eye"></i>
+            </a>
+
+            <a
+              href="https://github.com/mmalizadgan/hotelino"
+              class="link-details"
+              title="View on GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa fa-link"></i>
+            </a>
+
+            <a
+              class="portfolio-title"
+              href="https://github.com/mmalizadgan/hotelino"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Hotelino <span>Flutter Application</span>
+            </a>
+          </figure>
+        </div>
+      </div>
+
+      <!-- NFT MARKETPLACE -->
+      <div class="col-lg-4 col-md-6 portfolio-item flutter">
+        <div class="portfolio-wrap">
+          <figure>
+            <img
+              src="{% static 'resume/img/nftmarketplace.jpg' %}"
+              class="img-fluid"
+              alt="NFT Marketplace Flutter App"
+            />
+
+            <a
+              href="{% static 'resume/img/nftmarketplace.jpg' %}"
+              class="link-preview"
+              data-lightbox="portfolio"
+              data-title="NFT Marketplace"
+              title="Preview"
+            >
+              <i class="fa fa-eye"></i>
+            </a>
+
+            <a
+              href="https://github.com/mmalizadgan/nftmarketplace"
+              class="link-details"
+              title="View on GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa fa-link"></i>
+            </a>
+
+            <a
+              class="portfolio-title"
+              href="https://github.com/mmalizadgan/nftmarketplace"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              NFT Marketplace <span>Flutter Application</span>
+            </a>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
