@@ -2,25 +2,25 @@
 <div class="contact" id="contact">
   <div class="content-inner">
     <div class="content-header">
-      <h2>Contact</h2>
+      <h2>Contact | ارسل شده با render </h2>
     </div>
 
     <div class="row align-items-center">
       <div class="col-md-6">
         <div class="contact-info">
-          <p><i class="fa fa-user"></i>Mohammad Mahdi Alizadgan</p>
+          <p><i class="fa fa-user"></i>{{ first_name }} {{ last_name }}</p>
 
           <p><i class="fa fa-tag"></i>Computer Engineer & Developer</p>
 
           <p>
             <i class="fa fa-envelope"></i>
-            <a href="mailto:mmalizadgann@gmail.com"> mmalizadgann@gmail.com </a>
+            <a href="mailto:{{ profile.email }}"> {{ email }} </a>
           </p>
 
           <div class="social">
             <a
               class="btn"
-              href="https://github.com/mmalizadgan"
+              href="{{ github }}"
               target="_blank"
               rel="noopener noreferrer"
             >
